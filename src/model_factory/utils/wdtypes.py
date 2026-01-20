@@ -1,0 +1,102 @@
+from typing import (
+    Any,
+    Dict,
+    List,
+    Match,
+    Tuple,
+    Union,
+    Literal,
+    Callable,
+    Iterable,
+    Iterator,
+    Optional,
+    Generator,
+    Collection,
+)
+from types import SimpleNamespace
+from torch import Tensor
+from torchvision.transforms import (
+    Pad,
+    Lambda,
+    Resize,
+    Compose,
+    TenCrop,
+    FiveCrop,
+    ToTensor,
+    Grayscale,
+    Normalize,
+    CenterCrop,
+    RandomCrop,
+    ToPILImage,
+    ColorJitter,
+    PILToTensor,
+    RandomApply,
+    RandomOrder,
+    GaussianBlur,
+    RandomAffine,
+    RandomChoice,
+    RandomInvert,
+    RandomErasing,
+    RandomEqualize,
+    RandomRotation,
+    RandomSolarize,
+    RandomGrayscale,
+    RandomPosterize,
+    ConvertImageDtype,
+    InterpolationMode,
+    RandomPerspective,
+    RandomResizedCrop,
+    RandomAutocontrast,
+    RandomVerticalFlip,
+    LinearTransformation,
+    RandomHorizontalFlip,
+    RandomAdjustSharpness,
+)
+from torch.optim.optimizer import Optimizer
+from torch.optim.lr_scheduler import LRScheduler
+from torch.nn import Module
+from torch.utils.data.dataloader import DataLoader
+from src.model_factory.model.wide_deep import (
+    WideDeep
+)
+
+ListRules = Collection[Callable[[str], str]]
+Tokens = Collection[Collection[str]]
+Transforms = Union[
+    Pad,
+    Lambda,
+    Resize,
+    Compose,
+    TenCrop,
+    FiveCrop,
+    ToTensor,
+    Grayscale,
+    Normalize,
+    CenterCrop,
+    RandomCrop,
+    ToPILImage,
+    ColorJitter,
+    PILToTensor,
+    RandomApply,
+    RandomOrder,
+    GaussianBlur,
+    RandomAffine,
+    RandomChoice,
+    RandomInvert,
+    RandomErasing,
+    RandomEqualize,
+    RandomRotation,
+    RandomSolarize,
+    RandomGrayscale,
+    RandomPosterize,
+    ConvertImageDtype,
+    InterpolationMode,
+    RandomPerspective,
+    RandomResizedCrop,
+    RandomAutocontrast,
+    RandomVerticalFlip,
+    LinearTransformation,
+    RandomHorizontalFlip,
+    RandomAdjustSharpness,
+]
+ModelParams = Generator[Tensor, Tensor, Tensor]
